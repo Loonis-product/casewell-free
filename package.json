@@ -1,0 +1,19 @@
+{
+  "name": "casewell-free",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "recolor": "node scripts/recolor.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.7"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

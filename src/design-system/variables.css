@@ -1,0 +1,39 @@
+/* Names that read the roles and tokens of theme.css */
+:root,
+.theme-dark {
+  --fonts-weights--normal: 400;
+  --fonts-weights--medium: 500;
+  --content-width--container: var(--container-width);
+  --section-padding--medium: calc(var(--section-padding-medium) * var(--section-spacing));
+  --content-width--large: calc(var(--container-width) * 896 / 1400);
+  --content-width--medium: calc(var(--container-width) * 654 / 1400);
+  --fonts-weights--light: 300;
+  --content-width--small: calc(var(--container-width) * 480 / 1400);
+  --radius--default: var(--radius-card);
+  --font-size--body-small: calc(var(--size-body-small) * var(--scale-body));
+  --line-height--body-small: var(--leading-body-small);
+  --font-size--h1: calc(var(--size-h1) * var(--scale-headings));
+  --line-height--h1: var(--leading-h1);
+  --font-size--h2: calc(var(--size-h2) * var(--scale-headings));
+  --line-height--h2: var(--leading-h2);
+  --font-size--h3: calc(var(--size-h3) * var(--scale-headings));
+  --line-height--h3: var(--leading-h3);
+  --font-size--h4: calc(var(--size-h4) * var(--scale-headings));
+  --line-height--h4: var(--leading-h4);
+  --font-size--h5: calc(var(--size-h5) * var(--scale-headings));
+  --line-height--h5: var(--leading-h5);
+  --font-size--h6: calc(var(--size-h6) * var(--scale-headings));
+  --line-height--h6: var(--leading-h6);
+  --font-size--body-large: calc(var(--size-body-large) * var(--scale-body));
+  --line-height--body-large: var(--leading-body-large);
+  --font-size--body-tiny: calc(var(--size-body-tiny) * var(--scale-body));
+  --line-height--body-tiny: var(--leading-body-tiny);
+  --font-size--body-medium: calc(var(--size-body-medium) * var(--scale-body));
+  --line-height--body-medium: var(--leading-body-medium);
+  --font-size--badge: calc(var(--size-badge) * var(--scale-labels));
+  --line-height--badge: var(--leading-badge);
+  --font-size--button-normal: calc(var(--size-button-normal) * var(--scale-labels));
+  --line-height--button-normal: var(--leading-button-normal);
+  --font-size--button-small: calc(var(--size-button-small) * var(--scale-labels));
+  --line-height--button-small: var(--leading-button-small);
+}

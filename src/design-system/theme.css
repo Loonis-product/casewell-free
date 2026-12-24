@@ -1,0 +1,246 @@
+/* Colors, roles and tokens. Your own values go in src/styles/brand.css */
+:root {
+  --color-linen: #faf7f5;
+  --color-paper: #fdfcfb;
+  --color-sand: #f2ece9;
+  --color-shell: #ebe5e2;
+  --color-mist-line: #e3dddb;
+  --color-clay-line: #dbd6d4;
+  --color-taupe-line: #d4cfcd;
+  --color-stone: #ebe9e5;
+  --color-pebble-line: #c9c8c1;
+  --color-tab-stone: #f3f1ed;
+  --color-tab-plum: #302023;
+  --color-charcoal: #2c2e29;
+  --color-graphite: #292929;
+  --color-night-ink: #1d1d1d;
+  --color-menu-black: #000000;
+  --color-menu-white: #ffffff;
+  --color-clove: #736863;
+  --color-jet: #000000;
+  --color-espresso: #3e2a1f;
+  --color-deep-espresso: #2e1f17;
+}
+:root {
+  --role-ink: var(--color-charcoal);
+  --role-page: var(--color-linen);
+  --role-surface: var(--color-sand);
+  --role-accent: var(--color-espresso);
+  --role-accent-deep: var(--color-deep-espresso);
+  --role-line: var(--color-clay-line);
+  --role-on-photo: var(--color-linen);
+  --role-overlay: var(--color-espresso);
+  --role-raised: var(--color-paper);
+  --role-surface-2: var(--color-shell);
+  --role-line-soft: var(--color-mist-line);
+  --role-line-strong: var(--color-taupe-line);
+  --role-surface-3: var(--color-stone);
+  --role-line-deep: var(--color-pebble-line);
+  --role-ink-soft: var(--color-graphite);
+  --role-ink-deep: var(--color-night-ink);
+  --role-ink-black: var(--color-menu-black);
+  --role-panel: var(--color-menu-white);
+  --role-tab: var(--color-tab-stone);
+  --role-tab-line: var(--color-tab-plum);
+  --role-ink-muted: var(--color-clove);
+}
+.theme-dark {
+  color-scheme: dark;
+  --role-ink: #faf7f5;
+  --role-page: #1c1d1a;
+  --role-surface: #262723;
+  --role-accent: var(--role-accent-pale);
+  --role-accent-deep: var(--role-accent-pale);
+  --role-line: #3a3b36;
+  --role-on-photo: #faf7f5;
+  --role-overlay: #3e2a1f;
+  --role-raised: #222320;
+  --role-surface-2: #2e2f2a;
+  --role-line-soft: #33342f;
+  --role-line-strong: #45463f;
+  --role-surface-3: #2e2f2a;
+  --role-line-deep: #45463f;
+  --role-ink-soft: #faf7f5;
+  --role-ink-deep: #faf7f5;
+  --role-ink-black: #ffffff;
+  --role-panel: #222320;
+  --role-tab: #262723;
+  --role-tab-line: #faf7f5;
+  --role-ink-muted: #b0a7a1;
+}
+:root,
+.theme-dark {
+  --tone-panel-84-ink-soft: color-mix(in srgb, var(--role-panel) 84%, var(--role-ink-soft));
+  --tone-jet-a26: rgb(from var(--color-jet) r g b / calc(26 / 255));
+  --tone-on-photo-20: rgb(from var(--role-on-photo) r g b / 20%);
+  --tone-panel-76-ink-soft: color-mix(in srgb, var(--role-panel) 76%, var(--role-ink-soft));
+  --tone-ink-deep-55-ink-soft: color-mix(in srgb, var(--role-ink-deep) 55%, var(--role-ink-soft));
+  --tone-ink-soft-95-1-panel: color-mix(in srgb, var(--role-ink-soft) 95.1%, var(--role-panel));
+  --tone-panel-74-1-ink-soft: color-mix(in srgb, var(--role-panel) 74.1%, var(--role-ink-soft));
+  --tone-page-60: rgb(from var(--role-page) r g b / 60%);
+  --tone-page-86-7-ink-soft: color-mix(in srgb, var(--role-page) 86.7%, var(--role-ink-soft));
+  --tone-jet-a64: rgb(from var(--color-jet) r g b / calc(64 / 255));
+  --tone-panel-86-3-ink-soft: color-mix(in srgb, var(--role-panel) 86.3%, var(--role-ink-soft));
+  --tone-panel-40: rgb(from var(--role-panel) r g b / 40%);
+  --tone-jet-a8: rgb(from var(--color-jet) r g b / calc(8 / 255));
+  --tone-jet-a18: rgb(from var(--color-jet) r g b / calc(18 / 255));
+  --tone-jet-a15: rgb(from var(--color-jet) r g b / calc(15 / 255));
+  --tone-overlay-92: color-mix(in srgb, var(--role-overlay) 92%, transparent);
+}
+.home1_hero_right,
+.home1_principles_card,
+.home1_blog_card {
+  --role-page: var(--role-on-photo);
+  --button-primary-text: var(--role-page-outer);
+  --tone-page-60: rgb(from var(--role-page) r g b / 60%);
+  --tone-page-86-7-ink-soft: color-mix(in srgb, var(--role-page) 86.7%, var(--role-ink-soft));
+}
+:root,
+.theme-dark {
+  --role-page-outer: var(--role-page);
+}
+.home1_hero_right :is(input, select, textarea), .home1_principles_card :is(input, select, textarea), .home1_blog_card :is(input, select, textarea) {
+  --role-page: var(--role-page-outer);
+}
+:root {
+  --font-heading: "Source Serif 4", Georgia, serif;
+  --font-body: Geist, sans-serif;
+  --font-label: "Geist Mono", monospace;
+}
+:root {
+  --scale-headings: 1;
+  --scale-body: 1;
+  --scale-labels: 1;
+  --size-h1: 3.5rem;
+  --size-h2: 2.5rem;
+  --size-h3: 2rem;
+  --size-h4: 1.75rem;
+  --size-h5: 1.5rem;
+  --size-h6: 1.125rem;
+  --size-body-small: 1.05rem;
+  --size-body-large: 1.25rem;
+  --size-body-tiny: 1rem;
+  --size-body-medium: 1.125rem;
+  --size-badge: 1rem;
+  --size-button-normal: 1rem;
+  --size-button-small: 1rem;
+  --size-1-25rem: 1.25rem;
+  --size-2-5rem: 2.5rem;
+  --size-0-75rem: .75rem;
+  --size-2-8rem: 2.8rem;
+  --leading-body-small: 150%;
+  --leading-h1: 110%;
+  --leading-h2: 115%;
+  --leading-h3: 120%;
+  --leading-h4: 120%;
+  --leading-h5: 130%;
+  --leading-h6: 130%;
+  --leading-body-large: 150%;
+  --leading-body-tiny: 150%;
+  --leading-body-medium: 150%;
+  --leading-badge: 140%;
+  --leading-button-normal: 150%;
+  --leading-button-small: 150%;
+  --leading-140: 1.4;
+  --leading-100: 1;
+  --tracking-0-6: .6px;
+  --tracking-0-4: .4px;
+}
+:root {
+  --container-width: 1400px;
+  --section-spacing: 1;
+  --section-padding-medium: 96px;
+  --spacing-1: 1px;
+  --spacing-4: 4px;
+  --spacing-5: 5px;
+  --spacing-6: 6px;
+  --spacing-8: 8px;
+  --spacing-10: 10px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-20: 20px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-96: 96px;
+  --spacing-1-5rem: 1.5rem;
+  --spacing-1rem: 1rem;
+  --spacing-2rem: 2rem;
+  --spacing-3rem: 3rem;
+  --spacing-0-75rem: .75rem;
+  --spacing-1-25rem: 1.25rem;
+  --spacing-0-5rem: .5rem;
+  --spacing-4rem: 4rem;
+  --spacing-6rem: 6rem;
+  --spacing-2-5rem: 2.5rem;
+  --spacing-0-375rem: .375rem;
+  --spacing-0-25rem: .25rem;
+  --spacing-3-75rem: 3.75rem;
+  --spacing-0-125rem: .125rem;
+  --spacing-1-75rem: 1.75rem;
+  --spacing-1-875rem: 1.875rem;
+  --spacing-1-4rem: 1.4rem;
+  --spacing-0-6rem: .6rem;
+  --spacing-10rem: 10rem;
+}
+@media screen and (max-width: 991px) {
+  :root {
+    --section-padding-medium: 84px;
+  }
+}
+@media screen and (max-width: 767px) {
+  :root {
+    --size-h1: 2.625rem;
+    --size-h2: 1.875rem;
+    --size-h3: 1.5rem;
+    --size-h4: 1.3125rem;
+    --size-h5: 1.125rem;
+    --size-h6: 1rem;
+    --size-body-small: 1rem;
+    --size-body-large: 1.125rem;
+    --size-body-medium: 1.1rem;
+    --section-padding-medium: 72px;
+  }
+}
+@media screen and (max-width: 479px) {
+  :root {
+    --size-h1: 2.625rem;
+    --size-h2: 1.875rem;
+    --size-h3: 1.5rem;
+    --size-h4: 1.3125rem;
+    --size-h5: 1.125rem;
+    --size-h6: 1rem;
+    --size-body-small: 1rem;
+    --size-body-large: 1.125rem;
+    --size-body-medium: 1.1rem;
+    --section-padding-medium: 72px;
+  }
+}
+:root {
+  --radius-card: 12px;
+  --radius-button: 50px;
+  --radius-8: calc(var(--radius-card) * 8 / 12);
+  --radius-50: calc(var(--radius-card) * 50 / 12);
+}
+:root,
+.theme-dark {
+  --button-primary-bg: var(--role-accent);
+  --button-primary-text: var(--role-page);
+  --button-secondary-bg: var(--role-surface-2);
+  --button-secondary-text: var(--role-ink);
+  --button-secondary-bg-hover: var(--role-line-strong);
+}
+:root,
+.theme-dark {
+  --shadow-1: 0 0 3px 1px var(--role-accent);
+  --shadow-3: 0 16px 36px var(--tone-jet-a26), 0 40px 40px var(--tone-jet-a8);
+  --shadow-4: 0 16px 36px var(--tone-jet-a18), 0 40px 40px var(--tone-jet-a8);
+  --shadow-5: 0 8px 18px var(--tone-jet-a15), 0 20px 20px var(--tone-jet-a8);
+  --focus-ring: var(--role-accent);
+}
+:root {
+  --motion-fast: .2s;
+  --motion-base: .3s;
+  --motion-slow: .6s;
+  --ease-1: cubic-bezier(.22,.61,.36,1);
+}

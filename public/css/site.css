@@ -1,0 +1,65 @@
+/* Small additions */
+:where(img[width][height]){height:auto}
+:where(img[data-lx-autosize]){width:auto;height:auto}
+html.lx-motion [animate="fade-up"],
+html.lx-motion [animate="heading-reveal"],
+html.lx-motion [animate="stagger"],
+html.lx-motion [animate="image-reveal"],
+html.lx-motion [animate="rule-draw"],
+html.lx-motion [animate="bar-grow"],
+html.lx-motion [animate="bar-segments"] { opacity: 0; }
+html:not(.lx-ix) [class*="_card"] img { transition: transform var(--motion-slow) var(--ease-1); }
+html:not(.lx-ix) [class*="_card"]:hover img:not([class*="icon"]) { transform: scale(1.04); }
+.lx-lightbox { position: fixed; inset: 0; z-index: 9999; background: var(--tone-overlay-92); display: flex; align-items: center; justify-content: center; }
+.lx-lightbox img { max-width: 86vw; max-height: 86vh; object-fit: contain; border-radius: var(--radius-8); }
+.lx-lightbox button { position: absolute; background: none; border: 0; color: var(--role-panel); font-size: calc(var(--size-2-5rem) * var(--scale-headings)); cursor: pointer; padding: var(--spacing-1rem); line-height: var(--leading-100); }
+.lx-lb-close { top: 1rem; right: 1rem; }
+.lx-lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+.lx-lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+.w-tab-pane { display: none; }
+.w-tab-pane.w--tab-active { display: block; }
+.lx-nav-added { white-space: nowrap; }
+@media (max-width: 389px) { .home1_banner_item { padding: var(--spacing-1rem); } .home1_banner_item > * { min-width: 0; } }
+@media (max-width: 389px) { .home1_banner_wrap { grid-template-columns: minmax(0, 1fr); } .home1_banner_item { column-gap: var(--spacing-0-75rem); overflow-wrap: anywhere; } }
+/* a pale shade of the brand color, for buttons on dark panels */
+:root { --role-accent-pale: oklch(from var(--role-accent) 0.83 min(c, 0.03) h); --role-overlay: var(--role-accent-deep); }
+/* the logo is one color, so it follows npm run recolor. A logo with another file name shows as it is drawn */
+img[src="/images/CaseWell-Logo.svg"] { object-position: -99999px 0; background-color: var(--role-accent); -webkit-mask: url(../images/CaseWell-Logo.svg) center / contain no-repeat; mask: url(../images/CaseWell-Logo.svg) center / contain no-repeat; }
+/* parts that wait for their reveal stay transparent, but the Tab key and screen readers reach them */
+main [style*="visibility: hidden"]:not(.faq_answer, .w-slide, .w-slide *) { visibility: visible !important; }
+/* a slide that is not shown can't be reached with the Tab key */
+.w-slide[aria-hidden="true"] { animation: slide-away 0.5s forwards; }
+@keyframes slide-away { from { visibility: visible; } to { visibility: hidden; } }
+/* one matter, one small attorney card: no arrows and no gap */
+.w-slider:not(:has(.w-slide ~ .w-slide)) :is(.w-slider-arrow-left, .w-slider-arrow-right) { display: none; }
+.home1_attorneys_list-sm:has(> :only-child) { grid-template-columns: 1fr; }
+/* quieter text, still easy to read */
+.text-style-muted60 { opacity: 0.75; }
+/* the email address stays on one line on a phone, a longer one breaks inside its card */
+@media (max-width: 479px) {
+  .home1_banner_wrap { grid-template-columns: minmax(0, 1fr); }
+  .home1_banner_item > .home1_banner_img, .home1_banner_item > .home1_banner_icon-wrap { flex: none; width: 80px; height: 80px; }
+  .home1_banner_text { flex: 1; min-width: 0; }
+  .home1_banner_text .button { max-width: 100%; overflow-wrap: anywhere; }
+}
+/* no photo in the footer: the banner takes the full width */
+.footer_banners:not(:has(img)) { grid-template-columns: 1fr; }
+/* the plus of a question */
+.faq_plus { display: flex; position: relative; align-items: center; justify-content: center; width: 12px; height: 12px; }
+/* no photo yet: the brand color takes its place */
+.no-photo:not(.home1_hero_right) { background: var(--role-accent); }
+.home1_hero_right.no-photo::before { content: ""; position: absolute; inset: 1rem; border-radius: var(--radius--default); background: var(--role-accent); }
+@media (max-width: 991px) { .home1_hero_right.no-photo::before { inset: 1.5rem 0 0; } }
+/* the Pages menu, with the free version card */
+@media (min-width: 992px) {
+  .nav-dropdown-wrapper.w--open { width: max-content; min-width: 0; max-width: calc(100% - 2.5rem); }
+  .nav-dropdown-grid { grid-template-columns: minmax(max-content, 1.3fr) minmax(max-content, 1fr) minmax(max-content, 1fr) 15rem; }
+  .nav-dropdown-grid > :not(.nav_free) { white-space: nowrap; }
+}
+.nav_free { display: flex; flex-direction: column; align-items: flex-start; padding: 1.25rem; border-radius: var(--radius--default); background: var(--role-page); }
+.nav_free-title { color: var(--role-ink); font-family: var(--font-heading); font-size: 1.125rem; line-height: 1.35; }
+.nav_free-text { margin: 0.5rem 0 1.25rem; color: var(--role-ink-muted); font-size: 0.875rem; line-height: 1.55; }
+.nav_free .button { margin-top: auto; white-space: nowrap; }
+/* the company name as text, when there is no logo yet: <div class="name-logo">Name</div> */
+.name-logo { color: var(--role-accent); font-family: var(--font-heading); font-size: 1.5rem; line-height: 30px; white-space: nowrap; }
+.page-wrapper { min-height: 100vh; }
